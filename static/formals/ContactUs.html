@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us — iPrepare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: "hsl(var(--background))",
+              foreground: "hsl(var(--foreground))",
+              card: "hsl(var(--card))",
+              primary: {
+                DEFAULT: "hsl(var(--primary))",
+                foreground: "hsl(var(--primary-foreground))",
+              },
+              muted: {
+                DEFAULT: "hsl(var(--muted))",
+                foreground: "hsl(var(--muted-foreground))",
+              },
+              border: "hsl(var(--border))",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        --background: 0 0% 100%;
+        --foreground: 222.2 84% 4.9%;
+        --card: 0 0% 100%;
+        --primary: 222.2 47.4% 11.2%;
+        --primary-foreground: 210 40% 98%;
+        --muted: 210 40% 96.1%;
+        --muted-foreground: 215.4 16.3% 46.9%;
+        --border: 214.3 31.8% 91.4%;
+      }
+
+      .dark {
+        --background: 222.2 84% 4.9%;
+        --foreground: 210 40% 98%;
+        --card: 222.2 84% 4.9%;
+        --primary: 210 40% 98%;
+        --primary-foreground: 222.2 47.4% 11.2%;
+        --muted: 217.2 32.6% 17.5%;
+        --muted-foreground: 215 20.2% 65.1%;
+        --border: 217.2 32.6% 17.5%;
+      }
+
+      *,
+      ::before,
+      ::after {
+        border-color: hsl(var(--border));
+      }
+    </style>
+  </head>
+  <body class="bg-background text-foreground antialiased">
+    <main class="min-h-screen bg-background text-foreground">
+      <header class="border-b">
+        <div
+          class="mx-auto flex max-w-7xl items-center gap-3 px-4 py-5 sm:px-6 lg:px-8"
+        >
+          <div
+            class="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground"
+          >
+            <img src="/Icon Without Logo.png" class="size-6" alt="" />
+          </div>
+          <div>
+            <p class="text-lg font-bold tracking-tight">iPrepare</p>
+            <p class="text-xs text-muted-foreground">
+              Exam Preparation &amp; Quiz Platform
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <section class="border-b bg-muted/30">
+        <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+          <div
+            class="mb-5 inline-flex items-center gap-2 rounded-full border bg-background px-3 py-1.5 text-sm text-muted-foreground"
+          >
+            <svg
+              class="size-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            </svg>
+            Help &amp; Support
+          </div>
+          <h1 class="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
+            Contact Us
+          </h1>
+          <p
+            class="mt-5 max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg"
+          >
+            Questions about an exam, account, quiz challenge, or technical
+            issue? Send us a message and our team will be happy to help.
+          </p>
+          <div
+            class="mt-6 flex flex-wrap items-center gap-5 text-sm text-muted-foreground"
+          >
+            <span class="flex items-center gap-2">
+              <svg
+                class="size-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M8 2v4" />
+                <path d="M16 2v4" />
+                <rect width="18" height="18" x="3" y="4" rx="2" />
+                <path d="M3 10h18" />
+                <path d="M8 14h.01" />
+                <path d="M12 14h.01" />
+                <path d="M16 14h.01" />
+                <path d="M8 18h.01" />
+                <path d="M12 18h.01" />
+                <path d="M16 18h.01" />
+              </svg>
+              Support available throughout the year
+            </span>
+            <span class="flex items-center gap-2">
+              <svg
+                class="size-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+              Clear, secure support
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <div
+        class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-10 sm:px-6 lg:grid-cols-[260px_minmax(0,1fr)] lg:px-8 lg:py-14"
+      >
+        <aside class="h-fit lg:sticky lg:top-6">
+          <div class="rounded-xl border bg-card p-4">
+            <h2 class="mb-4 px-2 text-sm font-semibold">On this page</h2>
+            <nav aria-label="Contact Us sections" class="space-y-1">
+              <button
+                type="button"
+                data-section-target="contact-form"
+                class="nav-btn flex w-full items-center gap-3 rounded-lg bg-primary/10 px-3 py-2.5 text-left text-sm font-medium text-primary transition-colors"
+              >
+                <svg
+                  class="size-4 shrink-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                <span class="flex-1">Send a Message</span>
+                <svg
+                  class="nav-chevron size-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                data-section-target="support"
+                class="nav-btn flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                <svg
+                  class="size-4 shrink-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                  <path d="M12 17h.01" />
+                </svg>
+                <span class="flex-1">Support Areas</span>
+                <svg
+                  class="nav-chevron hidden size-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                data-section-target="response"
+                class="nav-btn flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                <svg
+                  class="size-4 shrink-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16.5 12" />
+                </svg>
+                <span class="flex-1">Response Times</span>
+                <svg
+                  class="nav-chevron hidden size-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                data-section-target="details"
+                class="nav-btn flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                <svg
+                  class="size-4 shrink-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span class="flex-1">Contact Details</span>
+                <svg
+                  class="nav-chevron hidden size-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+            </nav>
+          </div>
+        </aside>
+
+        <article class="min-w-0 space-y-8">
+          <div class="rounded-xl border bg-muted/30 p-5 sm:p-6">
+            <h2 class="mb-2 font-semibold">How can we help?</h2>
+            <p class="text-sm leading-7 text-muted-foreground">
+              Include as much detail as possible in your message, such as the
+              exam or feature involved and any relevant account information.
+              Never include passwords or payment credentials.
+            </p>
+          </div>
+
+          <section id="contact-form" class="scroll-mt-24 border-b pb-8 last:border-0">
+            <h2
+              class="mb-4 text-xl font-semibold tracking-tight text-foreground sm:text-2xl"
+            >
+              Send a Message
+            </h2>
+            <div class="space-y-4 text-sm leading-7 text-muted-foreground sm:text-base">
+              <form
+                id="contact-us-form"
+                class="grid gap-5 rounded-xl border bg-card p-5 sm:p-6"
+              >
+                <div class="grid gap-5 sm:grid-cols-2">
+                  <label class="grid gap-2 text-sm font-medium text-foreground">
+                    Name
+                    <input
+                      name="name"
+                      type="text"
+                      required
+                      class="h-11 rounded-lg border bg-background px-3 font-normal text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+                    />
+                  </label>
+                  <label class="grid gap-2 text-sm font-medium text-foreground">
+                    Email
+                    <input
+                      name="email"
+                      type="email"
+                      required
+                      class="h-11 rounded-lg border bg-background px-3 font-normal text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+                    />
+                  </label>
+                </div>
+                <label class="grid gap-2 text-sm font-medium text-foreground">
+                  Subject
+                  <input
+                    name="subject"
+                    type="text"
+                    required
+                    class="h-11 rounded-lg border bg-background px-3 font-normal text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+                  />
+                </label>
+                <label class="grid gap-2 text-sm font-medium text-foreground">
+                  Message
+                  <textarea
+                    name="message"
+                    required
+                    rows="7"
+                    class="resize-y rounded-lg border bg-background px-3 py-3 font-normal text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+                  ></textarea>
+                </label>
+                <div class="flex flex-wrap items-center gap-3">
+                  <button
+                    type="submit"
+                    class="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+                  >
+                    <svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"
+                      />
+                      <path d="m21.854 2.147-10.94 10.939" />
+                    </svg>
+                    Send Message
+                  </button>
+                  <p
+                    id="submit-status"
+                    role="status"
+                    class="hidden text-sm text-muted-foreground"
+                  >
+                    Your email application should open with the message prepared.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="support" class="scroll-mt-24 border-b pb-8 last:border-0">
+            <h2
+              class="mb-4 text-xl font-semibold tracking-tight text-foreground sm:text-2xl"
+            >
+              Support Areas
+            </h2>
+            <div class="space-y-4 text-sm leading-7 text-muted-foreground sm:text-base">
+              <div class="grid gap-4 sm:grid-cols-3">
+                <div class="rounded-xl border p-5">
+                  <div
+                    class="mb-3 flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary"
+                  >
+                    <svg
+                      class="size-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+                      />
+                      <path d="M22 10v6" />
+                      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                    </svg>
+                  </div>
+                  <h3 class="font-semibold text-foreground">
+                    Exams &amp; quizzes
+                  </h3>
+                  <p class="mt-2">
+                    Questions about exam selection, quiz attempts, results, and
+                    scoring.
+                  </p>
+                </div>
+
+                <div class="rounded-xl border p-5">
+                  <div
+                    class="mb-3 flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary"
+                  >
+                    <svg
+                      class="size-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m8 2 1.88 1.88" />
+                      <path d="M14.12 3.88 16 2" />
+                      <path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1" />
+                      <path
+                        d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"
+                      />
+                      <path d="M12 20v-9" />
+                      <path d="M6.53 9C4.6 8.8 3 7.1 3 5" />
+                      <path d="M6 13H2" />
+                      <path d="M3 21c0-2.1 1.7-3.9 3.8-4" />
+                      <path d="M20.97 5c0 2.1-1.6 3.8-3.5 4" />
+                      <path d="M22 13h-4" />
+                      <path d="M17.2 17c2.1.1 3.8 1.9 3.8 4" />
+                    </svg>
+                  </div>
+                  <h3 class="font-semibold text-foreground">
+                    Technical support
+                  </h3>
+                  <p class="mt-2">
+                    Report an issue, unexpected behavior, or difficulty using
+                    the platform.
+                  </p>
+                </div>
+
+                <div class="rounded-xl border p-5">
+                  <div
+                    class="mb-3 flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary"
+                  >
+                    <svg
+                      class="size-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                      />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  </div>
+                  <h3 class="font-semibold text-foreground">
+                    Account &amp; privacy
+                  </h3>
+                  <p class="mt-2">
+                    Account access, privacy requests, and other security
+                    concerns.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="response" class="scroll-mt-24 border-b pb-8 last:border-0">
+            <h2
+              class="mb-4 text-xl font-semibold tracking-tight text-foreground sm:text-2xl"
+            >
+              Response Times
+            </h2>
+            <div class="space-y-4 text-sm leading-7 text-muted-foreground sm:text-base">
+              <p>
+                We aim to respond to support messages within two business days.
+                Questions involving account security or privacy may require
+                additional verification and may take longer to resolve.
+              </p>
+              <p>
+                For urgent account security concerns, mark the subject line as
+                &quot;Urgent - Security&quot; so the message can be prioritised.
+              </p>
+            </div>
+          </section>
+
+          <section id="details" class="scroll-mt-24 border-b pb-8 last:border-0">
+            <h2
+              class="mb-4 text-xl font-semibold tracking-tight text-foreground sm:text-2xl"
+            >
+              Contact Details
+            </h2>
+            <div class="space-y-4 text-sm leading-7 text-muted-foreground sm:text-base">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="flex items-start gap-3 rounded-xl border p-5">
+                  <div
+                    class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"
+                  >
+                    <svg
+                      class="size-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect width="20" height="16" x="2" y="4" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-foreground">
+                      General support
+                    </h3>
+                    <p class="mt-1 text-sm">Questions and technical help</p>
+                    <a
+                      href="mailto:support@iprepare.com"
+                      class="break-all text-sm font-medium text-primary hover:underline"
+                    >
+                      support@iprepare.com
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 rounded-xl border p-5">
+                  <div
+                    class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"
+                  >
+                    <svg
+                      class="size-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                      />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-foreground">
+                      Privacy support
+                    </h3>
+                    <p class="mt-1 text-sm">Privacy and data requests</p>
+                    <a
+                      href="mailto:privacypolicy@iprepare.com"
+                      class="break-all text-sm font-medium text-primary hover:underline"
+                    >
+                      privacypolicy@iprepare.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <footer
+            class="flex flex-col gap-4 border-t pt-6 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <div>
+              <p class="font-semibold">iPrepare</p>
+              <p class="mt-1 text-sm text-muted-foreground">
+                Practise. Challenge. Track your progress.
+              </p>
+            </div>
+            <button
+              type="button"
+              id="back-to-top"
+              class="inline-flex items-center gap-2 self-start rounded-lg border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted sm:self-auto"
+            >
+              Back to top
+              <svg
+                class="size-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12 7-7 7 7" />
+                <path d="M12 19V5" />
+              </svg>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </main>
+
+    <script>
+      const navButtons = document.querySelectorAll(".nav-btn");
+      const activeClasses = ["bg-primary/10", "font-medium", "text-primary"];
+      const inactiveClasses = [
+        "text-muted-foreground",
+        "hover:bg-muted",
+        "hover:text-foreground",
+      ];
+
+      function navigateToSection(id) {
+        navButtons.forEach((btn) => {
+          const isActive = btn.dataset.sectionTarget === id;
+          const chevron = btn.querySelector(".nav-chevron");
+
+          if (isActive) {
+            btn.classList.remove(...inactiveClasses);
+            btn.classList.add(...activeClasses);
+            chevron?.classList.remove("hidden");
+          } else {
+            btn.classList.remove(...activeClasses);
+            btn.classList.add(...inactiveClasses);
+            chevron?.classList.add("hidden");
+          }
+        });
+
+        document.getElementById(id)?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      }
+
+      navButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          navigateToSection(btn.dataset.sectionTarget);
+        });
+      });
+
+      const contactForm = document.getElementById("contact-us-form");
+      const submitStatus = document.getElementById("submit-status");
+
+      contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(contactForm);
+        const name = String(data.get("name") ?? "");
+        const email = String(data.get("email") ?? "");
+        const subject = String(
+          data.get("subject") ?? "iPrepare support request"
+        );
+        const message = String(data.get("message") ?? "");
+        const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+
+        submitStatus.classList.remove("hidden");
+        window.location.href = `mailto:support@iprepare.com?subject=${encodeURIComponent(
+          subject
+        )}&body=${encodeURIComponent(body)}`;
+      });
+
+      document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
+</html>
