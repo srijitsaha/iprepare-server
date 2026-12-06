@@ -39,7 +39,6 @@ export const userAuthMW = async (req, res, next) => {
             return res.send({ message: "Please sign in", loggedIn: false, isNotSignedIn: true })
         }
     } catch (error) {
-        console.log(error)
         console.log(error.message == 'jwt expired')
         if (error.message == 'jwt expired') {
             // Decoding refresh token by jwt through secret key
