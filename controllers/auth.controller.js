@@ -170,7 +170,7 @@ export const getGoogleLoginCallbackPage = async (req, res) => {
         }
 
         const accessTokenPayload = { _id: user._id.toString(), email: user.email, sessionId: session._id.toString() };
-        const refreshTokenPayload = { sessionId: session._id.toString() };
+        const refreshTokenPayload = { _id: session._id.toString() };
 
         const accessToken = jwt.sign(accessTokenPayload, process.env.JWT_SECRET_KEY, { expiresIn: '15m' });
         const refreshToken = jwt.sign(refreshTokenPayload, process.env.JWT_SECRET_KEY, { expiresIn: '30d' });
