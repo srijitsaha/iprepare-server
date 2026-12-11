@@ -5,6 +5,7 @@ import { UserModel } from "../models/user.models.js"
 import { shuffleArray } from "../utilities/shuffleArray.js"
 import { checkChallengeStatus } from "../utilities/winInBattleMode.js"
 import { queryForJoinChallengesWithExams, queryForJoinChallengesWithUsers } from "../db/queries/partsOfAggregationQuery.js"
+import { totalQuestionsArrayForChallenges } from "../utilities/data/ExamDataToValidate.js"
 
 
 
@@ -95,9 +96,10 @@ export const getChallengeQuestions = async (req, res) => {
 export const createChallengeController = async (req, res) => {
     try {
         const { board, subject, topic, totalQuestions } = req.body
-        if (!(totalQuestions >= 5 && totalQuestions <= 15)) {
-            return res.status(400).send({ message: "Number of questions can't be less than 5 and greater than 15" })
+        if (!totalQuestionsArrayForChallenges.includes(Number.parseInt(req.query.totalQuestions))) {
+            return res.status(400).send({ success: false, message: `Total Questions values should be between these values - ${totalQuestionsArrayForChallenges.join(', ')}` })
         }
+
         const newChallenge = await ChallengeModel.create({ userId: [req.user._id], host: req.user._id, board, subject, topic, totalQuestions })
 
         return res.status(201).json({ success: true, challengeId: newChallenge._id })

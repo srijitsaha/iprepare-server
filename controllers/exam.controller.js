@@ -4,6 +4,7 @@ import { QuestionModel } from "../models/question.models.js"
 import { UserModel } from "../models/user.models.js"
 import { fillLastSevenDays } from "../utilities/fillRestStreaksData.js"
 import { OpenRouter } from '@openrouter/sdk'
+import { totalQuestionsArrayForExams } from "../utilities/data/ExamDataToValidate.js"
 
 
 const openrouter = new OpenRouter({
@@ -13,6 +14,11 @@ const openrouter = new OpenRouter({
 
 export const createExam = async (req, res) => {
   try {
+    if (!totalQuestionsArrayForExams.includes(Number.parseInt(req.query.totalQuestions))) {
+      return res.status(400).send({ success: false, message: `Total Questions values should be between these values - ${totalQuestionsArrayForExams.join(', ')}` })
+    }
+
+
     const newExam = await ExamModel.create({
       userId: req.user._id,
       board: req.query.board, subject: req.query.subject, topic: req.query.topic,
