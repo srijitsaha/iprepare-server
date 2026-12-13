@@ -627,6 +627,7 @@
         </article>
       </div>
     </main>
+    <script src="scripts/contactUsForm.js"></script>
 
     <script>
       const navButtons = document.querySelectorAll(".nav-btn");
@@ -663,26 +664,6 @@
         btn.addEventListener("click", () => {
           navigateToSection(btn.dataset.sectionTarget);
         });
-      });
-
-      const contactForm = document.getElementById("contact-us-form");
-      const submitStatus = document.getElementById("submit-status");
-
-      contactForm.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const data = new FormData(contactForm);
-        const name = String(data.get("name") ?? "");
-        const email = String(data.get("email") ?? "");
-        const subject = String(
-          data.get("subject") ?? "iPrepare support request"
-        );
-        const message = String(data.get("message") ?? "");
-        const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-
-        submitStatus.classList.remove("hidden");
-        window.location.href = `mailto:support@iprepare.com?subject=${encodeURIComponent(
-          subject
-        )}&body=${encodeURIComponent(body)}`;
       });
 
       document.getElementById("back-to-top").addEventListener("click", () => {
